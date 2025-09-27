@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowSkin - Skincare Company</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GlowSkin</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#hq">Headquarters</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner" id="home">
+    <h1 id="welcome">Hi, Welcome to GlowSkin</h1>
+    <p>Natural skincare solutions for glowing confidence.</p>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      GlowSkin is a skincare company committed to creating high-quality,
+      eco-friendly, and dermatologically tested skincare products that
+      enhance natural beauty. 
+    </p>
+  </section>
+
+  <!-- Profile -->
+  <section class="profile" id="profile">
+    <h2>Our Profile</h2>
+    <p>
+      GlowSkin was founded in 2018 with the mission to create skincare products
+      that are safe, natural, and effective. Our team consists of dermatologists,
+      scientists, and nature lovers who believe in the power of plants and science
+      combined.
+    </p>
+    <p>
+      Our products are available in more than 50 stores nationwide and are trusted
+      by thousands of customers. We prioritize sustainability, eco-friendly
+      packaging, and cruelty-free production.
+    </p>
+    <h3>Vision & Mission</h3>
+    <p><b>Vision:</b> To be the most trusted natural skincare brand in the world.</p>
+    <p><b>Mission:</b> Providing innovative skincare solutions using sustainable ingredients.</p>
+  </section>
+
+  <!-- Our Headquarters -->
+  <section class="hq" id="hq">
+    <h2>Our Headquarters</h2>
+    <div class="cities">
+      <div class="city">Jakarta</div>
+      <div class="city">Bandung</div>
+      <div class="city">Surabaya</div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section class="message" id="message">
+    <h2>Message Us</h2>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="08xxxx" required>
+
+      <label for="messageText">Message</label>
+      <textarea id="messageText" name="messageText" placeholder="Your message..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- Form output -->
+    <div id="formOutput"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 GlowSkin | Created by You</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
